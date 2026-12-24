@@ -1,0 +1,990 @@
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "cf8066e9-2700-4baa-ae22-faa087940a53") (paper "A4")
+(title_block (title "USB receiver - RF diversity front end") (date "2026-12-11") (rev "A") (company "Aumio Sarker") (comment 1 "Star hub + sync master for live sessions")(comment 2 "4-layer 1.0 mm, JLCPCB 4L class, via-in-pad (POFV) for aQFN73")(comment 3 "2 chip antennas, orthogonal, SKY13351 selection diversity")(comment 4 ""))
+(lib_symbols
+(symbol "Device:L"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "L"
+			(at -1.27 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L"
+			(at 1.905 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "inductor choke coil reactor magnetic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "L_0_1"
+			(arc
+				(start 0 2.54)
+				(mid 0.6323 1.905)
+				(end 0 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 1.27)
+				(mid 0.6323 0.635)
+				(end 0 0)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 0)
+				(mid 0.6323 -0.635)
+				(end 0 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 -1.27)
+				(mid 0.6323 -1.905)
+				(end 0 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "L_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "RF_Switch:SKY13351-378LF"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -7.62 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SKY13351-378LF"
+			(at 8.89 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RF:Skyworks_SKY13351_378LF"
+			(at 0 -26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Products/401-500/SKY13351_378LF_201132I.pdf"
+			(at 0 -24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "20 MHz to 6.0 GHz GaAs SPDT Switch, MLPD-6"
+			(at 0 -21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "rf spdt switch skyworks"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*SKY13351?378LF*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SKY13351-378LF_1_1"
+			(rectangle
+				(start -7.62 10.16)
+				(end 7.62 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.175 -3.81) (xy -2.54 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -3.048 1.27)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.794 1.27) (xy 2.921 3.937)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 -3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 -3.81) (xy 0 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.905) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.635) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.635) (xy 0 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -3.175) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 3.048 1.27)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 3.175 3.937)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 10.16 5.08 180)
+				(length 2.54)
+				(name "OUTPUT1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -12.7 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 2.54)
+				(name "OUTPUT2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -5.08 0)
+				(length 2.54)
+				(name "VCTL2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "INPUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -2.54 0)
+				(length 2.54)
+				(name "VCTL1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:Antenna_Chip"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "AE"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Antenna_Chip"
+			(at 0 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at -2.54 4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -2.54 4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ceramic chip antenna with pin for PCB trace"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "antenna"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Antenna_Chip_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -2.54 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 -1.27) (xy -1.27 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 1.27) (xy 0.635 1.27) (xy 0.635 -1.27) (xy -0.635 -1.27) (xy -0.635 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy 2.54 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 6.985) (xy 2.54 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -0.635) (xy 2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 6.985) (xy 2.54 1.905) (xy 1.27 6.985)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Antenna_Chip_1_1"
+			(pin input line
+				(at -2.54 -2.54 90)
+				(length 2.54)
+				(name "FEED"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -2.54 90)
+				(length 2.54)
+				(name "PCB_Trace"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(symbol (lib_id "RF_Switch:SKY13351-378LF") (at 38.1 30.48 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "ccbf911d-2185-4f6b-8023-04c142415932") (property "Reference" "U3" (at 38.1 18.72 0) (effects (font (size 1.27 1.27))))(property "Value" "SKY13351-378LF" (at 38.1 44.78 0) (effects (font (size 1.27 1.27))))(property "Footprint" "RF:Skyworks_SKY13351_378LF" (at 38.1 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 38.1 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "SPDT 0.1-6 GHz antenna diversity switch" (at 38.1 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "SKY13351-378LF" (at 38.1 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Skyworks" (at 38.1 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.3500" (at 38.1 30.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7dbf142b-9554-4457-a5ed-ff773e61d888"))(pin "2" (uuid "b0a09edb-19ab-4667-9c01-bd5dec1c6b82"))(pin "3" (uuid "b5b0d20e-82be-4b8e-9ce3-9c9a9a3a5238"))(pin "4" (uuid "8f850640-6554-47c2-acac-05261aa6d1fc"))(pin "5" (uuid "ff623393-2c08-4411-911a-585d8c2f9254"))(pin "6" (uuid "bb881e52-f30a-412d-baf5-9f1e6799c969")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "U3") (unit 1)))))
+(wire (pts (xy 48.26 25.4) (xy 50.8 25.4)) (stroke (width 0) (type default)) (uuid "c1ee953c-394d-4184-8be6-bad8ca75c1fc"))
+(label "SW_A" (at 50.8 25.4 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "52eb45e1-3644-4679-9e7b-a6513a880580"))
+(wire (pts (xy 38.1 43.18) (xy 38.1 45.72)) (stroke (width 0) (type default)) (uuid "f777cbf2-6464-4002-90e1-4e11b8a31777"))
+(global_label "GND" (shape bidirectional) (at 38.1 45.72 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "933359c3-dcaa-4453-98c0-85a5c0ca4ffc") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 38.1 45.72 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 48.26 30.48) (xy 50.8 30.48)) (stroke (width 0) (type default)) (uuid "c5e56b83-423a-43ae-8940-1686758be0d2"))
+(label "SW_B" (at 50.8 30.48 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "347f6842-fd2e-4b97-85e9-b18c7bea8680"))
+(wire (pts (xy 27.94 35.56) (xy 25.4 35.56)) (stroke (width 0) (type default)) (uuid "988b7c78-3dac-4912-9545-2f5dbf8a33d1"))
+(global_label "RF_VCTL2" (shape bidirectional) (at 25.4 35.56 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4239386c-d43f-474d-b977-6f72dfe041a3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 25.4 35.56 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 27.94 27.94) (xy 25.4 27.94)) (stroke (width 0) (type default)) (uuid "d7caa616-a218-400c-be44-4ccc0c4681e4"))
+(label "SW_IN" (at 25.4 27.94 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ceae9ef8-09a3-4337-af70-439a0978875c"))
+(wire (pts (xy 27.94 33.02) (xy 25.4 33.02)) (stroke (width 0) (type default)) (uuid "ca0aa2e5-6e96-4167-90b1-5646bece3170"))
+(global_label "RF_VCTL1" (shape bidirectional) (at 25.4 33.02 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6631cad9-497e-4377-baf4-53d709575242") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 25.4 33.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(symbol (lib_id "Device:C") (at 66.04 30.48 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5012dfe9-d2df-4f9e-b94e-519bb3a6d035") (property "Reference" "C17" (at 66.04 25.07 0) (effects (font (size 1.27 1.27))))(property "Value" "22p" (at 66.04 35.89 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 66.04 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 66.04 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "DC block" (at 66.04 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "GJM1555C1H220JB01D" (at 66.04 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 66.04 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0100" (at 66.04 30.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e8c3759b-b882-45cf-b44b-ec59ad8e60f0"))(pin "2" (uuid "fa101bd8-f984-4f89-9a67-142218e5d91b")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "C17") (unit 1)))))
+(wire (pts (xy 66.04 26.67) (xy 66.04 24.13)) (stroke (width 0) (type default)) (uuid "a270db77-22e1-4023-8a28-8c4c6936859b"))
+(label "SW_A" (at 66.04 24.13 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e8f3b34f-c01a-4eed-8b58-99622971b5af"))
+(wire (pts (xy 66.04 34.29) (xy 66.04 36.83)) (stroke (width 0) (type default)) (uuid "f88edc9e-fe62-4a66-87ed-a0d4d6f5c4e8"))
+(label "ANT_A_M" (at 66.04 36.83 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "087b92df-e8c7-4bec-86c1-0ed87d0011d4"))
+(symbol (lib_id "Device:C") (at 78.74 35.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "e002599f-fb33-4689-9fd1-c446b9a507bf") (property "Reference" "C18" (at 78.74 30.15 0) (effects (font (size 1.27 1.27))))(property "Value" "DNP" (at 78.74 40.97 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 78.74 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 78.74 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "pi shunt TUNE" (at 78.74 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "GJM1555C1H1R0BB01D" (at 78.74 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 78.74 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0100" (at 78.74 35.56 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "31e6df95-61d6-4eba-8ed3-c86504cadb44"))(pin "2" (uuid "437ed30f-4564-4218-923c-69a2961af324")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "C18") (unit 1)))))
+(wire (pts (xy 78.74 31.75) (xy 78.74 29.21)) (stroke (width 0) (type default)) (uuid "5e2e69e0-a194-43f7-855d-6d74ffa37fe8"))
+(label "ANT_A_M" (at 78.74 29.21 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "17442ca3-7505-407f-813a-2078a726a6c5"))
+(wire (pts (xy 78.74 39.37) (xy 78.74 41.91)) (stroke (width 0) (type default)) (uuid "59a06e39-6c75-4968-bfab-0835c2c5fb32"))
+(global_label "GND" (shape bidirectional) (at 78.74 41.91 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "03bf01dc-d576-4d7e-825a-016f79302768") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 78.74 41.91 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(symbol (lib_id "Device:C") (at 88.9 38.1 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "6dcbb2db-5770-4733-af93-5b9ed93b6c82") (property "Reference" "C19" (at 88.9 32.69 0) (effects (font (size 1.27 1.27))))(property "Value" "DNP" (at 88.9 43.51 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "pi shunt TUNE" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "GJM1555C1H1R0BB01D" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0100" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8d36c48a-382d-496f-a38a-0bd8595355d7"))(pin "2" (uuid "0397d9c0-6f03-4363-81f1-f377f7bb95ff")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "C19") (unit 1)))))
+(wire (pts (xy 88.9 34.29) (xy 88.9 31.75)) (stroke (width 0) (type default)) (uuid "fa63eaf4-3ab9-425a-b524-9994d387c46a"))
+(label "ANT_A_FEED" (at 88.9 31.75 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "94234960-0742-4687-8fd8-43606ceba9f2"))
+(wire (pts (xy 88.9 41.91) (xy 88.9 44.45)) (stroke (width 0) (type default)) (uuid "cfc256bd-aaf2-494a-853b-ed6ee4eef348"))
+(global_label "GND" (shape bidirectional) (at 88.9 44.45 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d0176922-0172-44f7-960e-0bd894131295") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 88.9 44.45 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(symbol (lib_id "Device:C") (at 101.6 30.48 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "1f295444-1468-41d3-b10b-dd5bc60a9796") (property "Reference" "C20" (at 101.6 25.07 0) (effects (font (size 1.27 1.27))))(property "Value" "22p" (at 101.6 35.89 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 101.6 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 101.6 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "DC block" (at 101.6 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "GJM1555C1H220JB01D" (at 101.6 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 101.6 30.48 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0100" (at 101.6 30.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "186b05de-dd37-42ce-8f07-03f8129fe5a3"))(pin "2" (uuid "6c95a072-8626-450f-90d3-de840da8842d")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "C20") (unit 1)))))
+(wire (pts (xy 101.6 26.67) (xy 101.6 24.13)) (stroke (width 0) (type default)) (uuid "2e2dc3a4-2a25-45c5-979b-cb0b71998811"))
+(label "SW_B" (at 101.6 24.13 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "11a0879d-361a-4b1b-97b1-c58940ef5cf5"))
+(wire (pts (xy 101.6 34.29) (xy 101.6 36.83)) (stroke (width 0) (type default)) (uuid "66fae349-ede1-4231-aa18-5c459774befc"))
+(label "ANT_B_M" (at 101.6 36.83 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f4a92e1d-93f0-4907-b7d0-0ee729bd2dd4"))
+(symbol (lib_id "Device:C") (at 111.76 35.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "baba0f64-d460-418f-917e-d90e484b8831") (property "Reference" "C21" (at 111.76 30.15 0) (effects (font (size 1.27 1.27))))(property "Value" "DNP" (at 111.76 40.97 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 111.76 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 111.76 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "pi shunt TUNE" (at 111.76 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "GJM1555C1H1R0BB01D" (at 111.76 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 111.76 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0100" (at 111.76 35.56 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a0296536-8624-4863-a2a4-de6237e4353c"))(pin "2" (uuid "86c7b09e-e239-46e2-aa0f-9decd0cef55d")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "C21") (unit 1)))))
+(wire (pts (xy 111.76 31.75) (xy 111.76 29.21)) (stroke (width 0) (type default)) (uuid "68a5e4e7-491f-4563-94d1-73d969f685e7"))
+(label "ANT_B_M" (at 111.76 29.21 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c52e0657-8fa7-427a-9311-c481daa21b53"))
+(wire (pts (xy 111.76 39.37) (xy 111.76 41.91)) (stroke (width 0) (type default)) (uuid "39888ed0-c53d-4874-a01c-a967fcb8a498"))
+(global_label "GND" (shape bidirectional) (at 111.76 41.91 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fdc626a7-f07b-4a01-918e-56889e6ea8b9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 111.76 41.91 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(symbol (lib_id "Device:C") (at 124.46 38.1 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "caa798ac-920e-4670-b028-f18fc154ee1b") (property "Reference" "C22" (at 124.46 32.69 0) (effects (font (size 1.27 1.27))))(property "Value" "DNP" (at 124.46 43.51 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 124.46 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 124.46 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "pi shunt TUNE" (at 124.46 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "GJM1555C1H1R0BB01D" (at 124.46 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 124.46 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0100" (at 124.46 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a24c7e94-43e0-454b-a456-9ebc28ee01e5"))(pin "2" (uuid "6eaef7be-2877-4006-96b0-a76b1801272e")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "C22") (unit 1)))))
+(wire (pts (xy 124.46 34.29) (xy 124.46 31.75)) (stroke (width 0) (type default)) (uuid "3f6cb240-02d5-41c5-aae4-d3875652e49b"))
+(label "ANT_B_FEED" (at 124.46 31.75 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c87de679-c8ba-4863-b23c-8bbdf666c0ea"))
+(wire (pts (xy 124.46 41.91) (xy 124.46 44.45)) (stroke (width 0) (type default)) (uuid "25e31b5f-36b8-439c-bce6-17a39dab03d6"))
+(global_label "GND" (shape bidirectional) (at 124.46 44.45 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e3d5f6ec-e021-4b63-b1ff-afe050c84085") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 124.46 44.45 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(symbol (lib_id "Device:L") (at 134.62 35.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "e19b2eb2-6526-446e-97e7-64b0b4da0bc6") (property "Reference" "L5" (at 134.62 30.15 0) (effects (font (size 1.27 1.27))))(property "Value" "1.8n" (at 134.62 40.97 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Inductor_SMD:L_0402_1005Metric" (at 134.62 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 134.62 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "pi series TUNE" (at 134.62 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "LQP03TN1N8B02D" (at 134.62 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 134.62 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0300" (at 134.62 35.56 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2bacccb5-2742-4a2a-a2f1-48fe4e5c251a"))(pin "2" (uuid "80562df9-ebb8-4863-a106-b4ae53d59f53")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "L5") (unit 1)))))
+(wire (pts (xy 134.62 31.75) (xy 134.62 29.21)) (stroke (width 0) (type default)) (uuid "df362f5d-9e53-4929-a55d-2a6a4abcb0ea"))
+(label "ANT_A_M" (at 134.62 29.21 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ced0b7d8-47b4-4090-9775-23de0e970663"))
+(wire (pts (xy 134.62 39.37) (xy 134.62 41.91)) (stroke (width 0) (type default)) (uuid "34780e12-e8ad-4ac9-9882-824839e66cac"))
+(label "ANT_A_FEED" (at 134.62 41.91 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b8092bd1-b1a0-4a5e-8aa6-0d3075bfe8e0"))
+(symbol (lib_id "Device:L") (at 142.24 35.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "90d8ac3d-0cae-4fea-bab9-3d691712c29a") (property "Reference" "L6" (at 142.24 30.15 0) (effects (font (size 1.27 1.27))))(property "Value" "1.8n" (at 142.24 40.97 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Inductor_SMD:L_0402_1005Metric" (at 142.24 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 142.24 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "pi series TUNE" (at 142.24 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "LQP03TN1N8B02D" (at 142.24 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 142.24 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0300" (at 142.24 35.56 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "04afae9e-2b9c-47bd-889a-9870ebbeb057"))(pin "2" (uuid "4f5d474b-3359-45c7-9110-584f185b10bd")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "L6") (unit 1)))))
+(wire (pts (xy 142.24 31.75) (xy 142.24 29.21)) (stroke (width 0) (type default)) (uuid "476f9614-054c-45d7-8528-9d2556426073"))
+(label "ANT_B_M" (at 142.24 29.21 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8650b57b-cd88-41d6-b5e1-37fe8fd6b9fa"))
+(wire (pts (xy 142.24 39.37) (xy 142.24 41.91)) (stroke (width 0) (type default)) (uuid "94b04789-efd8-45c6-8c24-cc02e535ab93"))
+(label "ANT_B_FEED" (at 142.24 41.91 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e1257d73-2038-4d09-b278-964e29ef501c"))
+(symbol (lib_id "Device:Antenna_Chip") (at 152.4 27.94 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "4b19a3d0-1b39-4561-ac29-d35d0297fb55") (property "Reference" "AE1" (at 152.4 19.355 0) (effects (font (size 1.27 1.27))))(property "Value" "2450AT18B100" (at 152.4 32.08 0) (effects (font (size 1.27 1.27))))(property "Footprint" "RF_Antenna:Johanson_2450AT18x100" (at 152.4 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 152.4 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "chip antenna A" (at 152.4 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "2450AT18B100E" (at 152.4 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Johanson Technology" (at 152.4 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.2200" (at 152.4 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a7068976-071c-47aa-9d2c-02eb3052b858"))(pin "2" (uuid "861e6a94-476f-458a-9446-7f46aaa5865f")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "AE1") (unit 1)))))
+(wire (pts (xy 149.86 30.48) (xy 149.86 33.02)) (stroke (width 0) (type default)) (uuid "e2ed4d94-5700-46a4-99fc-818f5e59634b"))
+(label "ANT_A_FEED" (at 149.86 33.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "88f9f48f-e9b4-4898-81a2-ad0669d69fb4"))
+(no_connect (at 154.94 30.48) (uuid "680e927d-3543-449f-8ed7-34e087070b51"))
+(symbol (lib_id "Device:Antenna_Chip") (at 165.1 27.94 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f2a87e8c-4572-4c5d-9212-f6047ff36c61") (property "Reference" "AE2" (at 165.1 19.355 0) (effects (font (size 1.27 1.27))))(property "Value" "2450AT18B100" (at 165.1 32.08 0) (effects (font (size 1.27 1.27))))(property "Footprint" "RF_Antenna:Johanson_2450AT18x100" (at 165.1 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 165.1 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "chip antenna B" (at 165.1 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "2450AT18B100E" (at 165.1 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Johanson Technology" (at 165.1 27.94 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.2200" (at 165.1 27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d18a75c1-5973-4d5c-b047-422ee84b4695"))(pin "2" (uuid "31458a2f-e005-4ead-8552-3969030dc531")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "AE2") (unit 1)))))
+(wire (pts (xy 162.56 30.48) (xy 162.56 33.02)) (stroke (width 0) (type default)) (uuid "a324a08c-4574-435f-afec-3a3d0d2ea8b7"))
+(label "ANT_B_FEED" (at 162.56 33.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "20c49aab-19b6-4557-a8c8-e4ece8b375c6"))
+(no_connect (at 167.64 30.48) (uuid "4ab9299d-74f3-476c-8537-cd932260968d"))
+(symbol (lib_id "Device:C") (at 180.34 33.02 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "2b7a75f7-3cd0-4801-a583-d0a0a8b10743") (property "Reference" "C15" (at 180.34 27.61 0) (effects (font (size 1.27 1.27))))(property "Value" "0.8p" (at 180.34 38.43 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 180.34 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 180.34 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "TUNE" (at 180.34 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "GJM1555C1HR80BB01D" (at 180.34 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 180.34 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0100" (at 180.34 33.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "12a8cfff-0cac-418f-b8d9-49bf7095dc26"))(pin "2" (uuid "ef5f873a-fb16-46ba-aa41-1176438d9cda")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "C15") (unit 1)))))
+(wire (pts (xy 180.34 29.21) (xy 180.34 26.67)) (stroke (width 0) (type default)) (uuid "3f080e9f-62ed-4f91-ba10-c4438806a8e7"))
+(label "RF_50" (at 180.34 26.67 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8c5732f3-c1e5-4261-b749-7808a83e939f"))
+(wire (pts (xy 180.34 36.83) (xy 180.34 39.37)) (stroke (width 0) (type default)) (uuid "630d3ddc-8cf3-443c-a44c-289062849f63"))
+(global_label "GND" (shape bidirectional) (at 180.34 39.37 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0cbc3aca-14d9-44c5-a28f-b3ddd483968c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 180.34 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(symbol (lib_id "Device:C") (at 190.5 33.02 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "25894a5f-b1c4-4328-b831-6fd4c416b1fa") (property "Reference" "C16" (at 190.5 27.61 0) (effects (font (size 1.27 1.27))))(property "Value" "22p" (at 190.5 38.43 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 190.5 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 190.5 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "DC block (switch requires)" (at 190.5 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "GJM1555C1H220JB01D" (at 190.5 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 190.5 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0100" (at 190.5 33.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "409145e3-ddeb-4941-a01a-8d578b0d18b7"))(pin "2" (uuid "dff820d0-ff84-4eac-b679-9cea87a6b0f0")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "C16") (unit 1)))))
+(wire (pts (xy 190.5 29.21) (xy 190.5 26.67)) (stroke (width 0) (type default)) (uuid "16a5572e-6784-4195-a9a5-32eaaebdd43f"))
+(label "RF_50" (at 190.5 26.67 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9ce4e27b-6392-4aab-b0aa-73e1a763c75e"))
+(wire (pts (xy 190.5 36.83) (xy 190.5 39.37)) (stroke (width 0) (type default)) (uuid "1f5821bd-ef5b-4111-9f4b-07d96b2b16f2"))
+(label "SW_IN" (at 190.5 39.37 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "85a9dd38-a522-4e75-97ca-25c8fe9f7576"))
+(symbol (lib_id "Device:L") (at 200.66 33.02 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "8960ba59-b5d7-4550-bf13-1fed31fbce4b") (property "Reference" "L4" (at 200.66 27.61 0) (effects (font (size 1.27 1.27))))(property "Value" "3.9n" (at 200.66 38.43 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Inductor_SMD:L_0402_1005Metric" (at 200.66 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 200.66 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Nordic ref match, TUNE" (at 200.66 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "LQP03TN3N9B02D" (at 200.66 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Manufacturer" "Murata" (at 200.66 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Cost_USD_1k" "0.0300" (at 200.66 33.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b08c5dce-6f40-464a-8d5d-bef59b569c81"))(pin "2" (uuid "4f175f79-4766-44a0-a140-5bfe4527ba28")) (instances (project "dongle" (path "/2af47b2c-fabc-4777-913d-a24a9d76850e/38a1a1d4-58a2-4093-96f6-4853d1634245" (reference "L4") (unit 1)))))
+(wire (pts (xy 200.66 29.21) (xy 200.66 26.67)) (stroke (width 0) (type default)) (uuid "766961e6-31eb-4c31-9085-4fba4c165111"))
+(global_label "RF_ANT" (shape bidirectional) (at 200.66 26.67 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f3efdf37-7f01-4fec-9f18-73f54bd9d293") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 200.66 26.67 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 200.66 36.83) (xy 200.66 39.37)) (stroke (width 0) (type default)) (uuid "440a279a-7bb9-496b-bb21-420de1c2ed7d"))
+(label "RF_50" (at 200.66 39.37 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "53313baa-148b-41a0-8ece-1c3b7c018901"))
+(text "ANT -> Nordic ref match -> SKY13351-378LF SPDT -> two chip antennas at 90 deg.\nVCTL1/VCTL2 complementary from GPIO, switched in the 40 us ramp-up before each slot." (exclude_from_sim no) (at 15 150 0) (effects (font (size 1.6 1.6)) (justify left top)) (uuid "1ec5f24b-400c-4e0e-a9fc-ec572d0dd0d0"))
+(embedded_fonts no)
+)

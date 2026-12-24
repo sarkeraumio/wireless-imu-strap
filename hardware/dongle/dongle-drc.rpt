@@ -1,0 +1,58 @@
+** Drc report for dongle.kicad_pcb **
+** Created on 2026-12-24T23:06:29 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 4 DRC violations **
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0945 mm)
+    Local override; error
+    @(130.5150 mm, 108.5000 mm): Pad 2 [GND] of U3 on F.Cu
+    @(131.4850 mm, 108.1120 mm): Track [RF_VCTL1] on F.Cu, length 0.3748 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0945 mm)
+    Local override; error
+    @(130.5150 mm, 108.5000 mm): Pad 2 [GND] of U3 on F.Cu
+    @(131.2200 mm, 107.8470 mm): Track [RF_VCTL1] on F.Cu, length 0.1690 mm
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 115.5000 mm): Segment on Edge.Cuts
+    @(100.1150 mm, 102.3900 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 115.5000 mm): Segment on Edge.Cuts
+    @(100.1150 mm, 114.6100 mm): Segment of J1 on F.Silkscreen
+
+** Found 6 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.3120 mm, 104.3040 mm): Track [GND] on F.Cu, length 0.4950 mm
+    @(113.8240 mm, 106.2430 mm): Track [GND] on F.Cu, length 0.0003 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.5090 mm, 101.8580 mm): Track [GND] on F.Cu, length 0.4870 mm
+    @(122.4800 mm, 102.4040 mm): Track [GND] on F.Cu, length 0.0002 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.7500 mm, 106.6000 mm): Pad H23 [RF_ANT] of U1 on F.Cu
+    @(125.5150 mm, 108.5000 mm): Pad 1 [RF_ANT] of L4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.0238 mm, 111.0072 mm): Pad 1 [SW_B] of C20 on F.Cu
+    @(130.5150 mm, 108.8500 mm): Pad 3 [SW_B] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.5150 mm, 108.1500 mm): Pad 1 [SW_A] of U3 on F.Cu
+    @(132.5000 mm, 108.9800 mm): Pad 1 [SW_A] of C17 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.0000 mm, 110.3500 mm): Pad AC13 [RESET_N] of U1 on F.Cu
+    @(124.5007 mm, 110.6936 mm): Pad 1 [RESET_N] of TP3 on B.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

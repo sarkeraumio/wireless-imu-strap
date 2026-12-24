@@ -1,0 +1,160 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.6,
+        "min_via_annular_width": 0.13,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.25,
+        "min_hole_clearance": 0.19,
+        "min_hole_to_hole": 0.25,
+        "min_connection": 0.0,
+        "solder_mask_to_copper_clearance": 0.0
+      }
+    }
+  },
+  "meta": {
+    "filename": "dock.kicad_pro",
+    "version": 3
+  },
+  "sheets": [
+    [
+      "b8bcf207-4d5f-41c4-b8e4-5b580a776ac5",
+      "Root"
+    ],
+    [
+      "90a7e73e-8530-424f-8f30-f47a1fb12de5",
+      "USB-C input, CC detect, 3.3 V"
+    ],
+    [
+      "5cf1c708-c7a5-4452-921e-a3ff99775daa",
+      "USB 2.0 hubs (2 x USB2514B, MTT)"
+    ],
+    [
+      "41958c61-d409-4ee6-88d8-3cff7fcc7bee",
+      "7 node slots"
+    ]
+  ],
+  "text_variables": {},
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 4
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VBUS_C"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S1_5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S2_5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S3_5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S4_5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S5_5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S6_5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S7_5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S1_VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S2_VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S3_VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S4_VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S5_VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S6_VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "S7_VBUS"
+      }
+    ]
+  }
+}

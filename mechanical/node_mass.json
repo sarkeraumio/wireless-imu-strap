@@ -1,0 +1,31 @@
+{
+ "envelope_mm": [
+  27.6,
+  22.6,
+  8.31
+ ],
+ "envelope_box_cm3": 5.187,
+ "lid_cm3": 0.669,
+ "base_cm3": 0.845,
+ "cell_cm3": 2.0,
+ "pcb_cm3": 0.353,
+ "parts_3d_cm3": 0.417,
+ "mass_g": {
+  "plastic": 1.82,
+  "cell": 3.2,
+  "pcb": 0.65,
+  "parts": 0.55,
+  "misc": 0.25,
+  "total": 6.47
+ },
+ "stack_mm": {
+  "base": 0.8,
+  "gap": 0.2,
+  "cell": 4.0,
+  "foam": 0.2,
+  "pcb": 0.71,
+  "parts": 1.41,
+  "gap_top": 0.2,
+  "lid": 0.8
+ }
+}

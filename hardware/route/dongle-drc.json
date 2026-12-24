@@ -1,0 +1,269 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T00:19:11",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "dongle.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.4950 mm",
+                    "pos": {
+                        "x": 114.312,
+                        "y": 104.304
+                    },
+                    "uuid": "8cd904d3-53e7-4340-b41f-d2579da8b661"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0003 mm",
+                    "pos": {
+                        "x": 113.824,
+                        "y": 106.243
+                    },
+                    "uuid": "8776e697-b0f2-4dff-b3c9-276a0c493340"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.4870 mm",
+                    "pos": {
+                        "x": 120.509,
+                        "y": 101.858
+                    },
+                    "uuid": "4b3ee32a-492a-4299-a902-f89fd0297b80"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0002 mm",
+                    "pos": {
+                        "x": 122.48,
+                        "y": 102.404
+                    },
+                    "uuid": "e262a221-c48b-4402-a04e-db8f57f24538"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad H23 [RF_ANT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 121.75,
+                        "y": 106.6
+                    },
+                    "uuid": "33f2a72d-6a6c-4b8f-a3b6-9ec5c599ec3b"
+                },
+                {
+                    "description": "Pad 1 [RF_ANT] of L4 on F.Cu",
+                    "pos": {
+                        "x": 125.515,
+                        "y": 108.5
+                    },
+                    "uuid": "71f89fb2-8b2e-4046-b46b-b5b28d4e1bfb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [SW_B] of C20 on F.Cu",
+                    "pos": {
+                        "x": 130.023761,
+                        "y": 111.007179
+                    },
+                    "uuid": "baf3d33d-4bc0-4849-8d38-1bac8196f22d"
+                },
+                {
+                    "description": "Pad 3 [SW_B] of U3 on F.Cu",
+                    "pos": {
+                        "x": 130.515,
+                        "y": 108.85
+                    },
+                    "uuid": "65a17095-1105-41aa-9472-7c00d3d16c7f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [SW_A] of U3 on F.Cu",
+                    "pos": {
+                        "x": 130.515,
+                        "y": 108.15
+                    },
+                    "uuid": "36399b11-2fff-43c9-a87d-55f276ab6d7a"
+                },
+                {
+                    "description": "Pad 1 [SW_A] of C17 on F.Cu",
+                    "pos": {
+                        "x": 132.5,
+                        "y": 108.98
+                    },
+                    "uuid": "23387081-df9a-4b0e-ab65-941bd931840f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad AC13 [RESET_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 110.35
+                    },
+                    "uuid": "4225eb4e-ad81-4737-8447-41201ce3bd3e"
+                },
+                {
+                    "description": "Pad 1 [RESET_N] of TP3 on B.Cu",
+                    "pos": {
+                        "x": 124.500672,
+                        "y": 110.693587
+                    },
+                    "uuid": "62c09e11-7608-4ff2-b630-715231cf6c4d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0945 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 130.515,
+                        "y": 108.5
+                    },
+                    "uuid": "2d29be22-60cd-4fac-9dca-f74a72dd8774"
+                },
+                {
+                    "description": "Track [RF_VCTL1] on F.Cu, length 0.1690 mm",
+                    "pos": {
+                        "x": 131.22,
+                        "y": 107.847
+                    },
+                    "uuid": "896585dd-ba61-4687-b0bc-180363581e3b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0945 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 130.515,
+                        "y": 108.5
+                    },
+                    "uuid": "2d29be22-60cd-4fac-9dca-f74a72dd8774"
+                },
+                {
+                    "description": "Track [RF_VCTL1] on F.Cu, length 0.3748 mm",
+                    "pos": {
+                        "x": 131.485,
+                        "y": 108.112
+                    },
+                    "uuid": "84aef0b1-3eb1-43f2-b6ab-eafebdabe93f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 115.5
+                    },
+                    "uuid": "fdbde902-89f2-4738-a041-089a6d1942d1"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 100.115,
+                        "y": 102.39
+                    },
+                    "uuid": "b466e0c4-4f2e-49bf-a366-c7dc5c4d43a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 115.5
+                    },
+                    "uuid": "fdbde902-89f2-4738-a041-089a6d1942d1"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 100.115,
+                        "y": 114.61
+                    },
+                    "uuid": "64d2e281-132d-4739-a858-8503f212ec4b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        }
+    ]
+}

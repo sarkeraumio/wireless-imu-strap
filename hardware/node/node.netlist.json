@@ -1,0 +1,1868 @@
+{
+ "board": "node",
+ "title": "IMU node",
+ "rev": "A",
+ "root_uuid": "d24006e5-4019-432f-aaa8-72135f28024d",
+ "pcb": {
+  "w": 25.0,
+  "h": 20.0,
+  "r": 2.0,
+  "layers": 4,
+  "thickness": 0.8,
+  "fabclass": "JLCPCB 4-layer, 0.8 mm, 0.1/0.1 mm trace/space, 0.2 mm drill / 0.4 mm via, ENIG, via-in-pad not required",
+  "keepouts": [
+   [
+    0.0,
+    0.0,
+    6.0,
+    9.0
+   ]
+  ],
+  "planes": [
+   [
+    "In1.Cu",
+    "GND"
+   ],
+   [
+    "In2.Cu",
+    "+3V0"
+   ]
+  ],
+  "outlines": [
+   [
+    "cell",
+    [
+     0.0,
+     0.0,
+     25.0,
+     20.0
+    ],
+    "B",
+    "Cell LP402025 25x20x4.0 (under PCB)"
+   ],
+   [
+    "enclosure",
+    [
+     -1.3,
+     -1.3,
+     26.3,
+     21.3
+    ],
+    "F",
+    "Enclosure outer 27.6x22.6x8.1 mm (R3 limit 45x30x12)"
+   ]
+  ],
+  "place": {
+   "AE1": [
+    2.0,
+    4.0,
+    90,
+    "F"
+   ],
+   "U1": [
+    10.6,
+    5.0,
+    180,
+    "F"
+   ],
+   "Y1": [
+    10.6,
+    9.9,
+    0,
+    "F"
+   ],
+   "U2": [
+    19.8,
+    5.0,
+    90,
+    "F"
+   ],
+   "Y2": [
+    23.4,
+    2.2,
+    90,
+    "F"
+   ],
+   "U3": [
+    20.2,
+    15.2,
+    90,
+    "F"
+   ],
+   "J1": [
+    6.6,
+    18.2,
+    0,
+    "F"
+   ],
+   "U4": [
+    6.0,
+    13.6,
+    0,
+    "F"
+   ],
+   "U6": [
+    13.0,
+    18.4,
+    90,
+    "F"
+   ],
+   "U5": [
+    12.4,
+    13.2,
+    0,
+    "F"
+   ],
+   "L5": [
+    15.0,
+    13.2,
+    90,
+    "F"
+   ],
+   "D1": [
+    15.2,
+    10.4,
+    0,
+    "F"
+   ],
+   "BT1": [
+    20.0,
+    17.2,
+    0,
+    "B"
+   ],
+   "TH1": [
+    14.0,
+    6.0,
+    0,
+    "B"
+   ]
+  },
+  "groups": {
+   "AE1": [
+    "L4",
+    "C14",
+    "C15",
+    "L3",
+    "C13"
+   ],
+   "Y1": [
+    "C20",
+    "C21"
+   ],
+   "U1": [
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "L1",
+    "L2",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "R7"
+   ],
+   "U2": [
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13"
+   ],
+   "U3": [
+    "C27",
+    "R14"
+   ],
+   "U4": [
+    "C1",
+    "C2",
+    "C3",
+    "R1",
+    "R2",
+    "R3",
+    "R5",
+    "R6",
+    "C6"
+   ],
+   "U5": [
+    "C4",
+    "C5",
+    "R4"
+   ]
+  },
+  "bottom_tp": true,
+  "root_notes": "Node: nRF52833 + BNO085 + 64 MiB NOR + BQ25180 + TPS62840 + 140 mAh LiPo. Identical for all 7 strap positions (R1)."
+ },
+ "parts": [
+  {
+   "ref": "J1",
+   "value": "DockContacts",
+   "footprint": "IMUStrap:NodeContacts_4x_P2.54",
+   "pins": {
+    "1": "VIN",
+    "2": "USB_DN",
+    "3": "USB_DP",
+    "4": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "b6b6909b-6d96-4595-8783-51ad1b04753d",
+   "mpn": "PCB pads, ENIG (hard-gold option)",
+   "mfr": "-",
+   "cost": 0.0,
+   "desc": "4 gold pads exposed through lid gasket",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "U6",
+   "value": "USBLC6-2P6",
+   "footprint": "Package_TO_SOT_SMD:SOT-666",
+   "pins": {
+    "1": "USB_DP",
+    "6": "USB_DP",
+    "3": "USB_DN",
+    "4": "USB_DN",
+    "5": "VIN",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "dac9408b-7b87-4acc-8050-5b033c229d7d",
+   "mpn": "USBLC6-2P6",
+   "mfr": "STMicroelectronics",
+   "cost": 0.12,
+   "desc": "ESD protection, dock pads",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "U4",
+   "value": "BQ25180",
+   "footprint": "Package_BGA:Texas_DSBGA-8_0.705x1.468mm_Layout2x4_P0.4mm",
+   "pins": {
+    "A2": "VIN",
+    "B2": "VSYS",
+    "C2": "VBAT",
+    "D2": "GND",
+    "B1": "I2C_SCL",
+    "C1": "I2C_SDA",
+    "A1": "CHG_INT_N",
+    "D1": "CHG_TS"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "60373206-4268-44a9-98db-e34aa579c838",
+   "mpn": "BQ25180YBGR",
+   "mfr": "Texas Instruments",
+   "cost": 0.62,
+   "desc": "1-cell linear charger, power path, ship mode, I2C",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": true
+  },
+  {
+   "ref": "C1",
+   "value": "1u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "VIN",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "2c48b8b6-10fc-4240-8fbc-ee9c35f1ffd7",
+   "mpn": "GRM155R61A105KE15D",
+   "mfr": "Murata",
+   "cost": 0.004,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C2",
+   "value": "10u",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "VSYS",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "a29b8597-a23b-4e56-a981-100e22af6ed4",
+   "mpn": "GRM188R61A106KE69D",
+   "mfr": "Murata",
+   "cost": 0.012,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C3",
+   "value": "1u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "VBAT",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "d03bf538-812b-49db-b039-b98e7da6382c",
+   "mpn": "GRM155R61A105KE15D",
+   "mfr": "Murata",
+   "cost": 0.004,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TH1",
+   "value": "10k B3380",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "CHG_TS",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "969fd3e7-ca9f-4bda-9cfc-cdc0150ef390",
+   "mpn": "NCP15XH103F03RC",
+   "mfr": "Murata",
+   "cost": 0.03,
+   "desc": "NTC on cell face, JEITA",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R1",
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "CHG_INT_N"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "232cff9d-daac-49c2-b03a-09716c1d4082",
+   "mpn": "RC0402FR-0710KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R2",
+   "value": "4.7k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "I2C_SCL"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "96ac5ad2-803d-4696-adc1-ea3fbad584c7",
+   "mpn": "RC0402FR-074R7KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R3",
+   "value": "4.7k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "I2C_SDA"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "d2e69977-558b-49c9-947c-6825da8317f7",
+   "mpn": "RC0402FR-074R7KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "BT1",
+   "value": "LP402025 140mAh",
+   "footprint": "IMUStrap:CellTabs_2x",
+   "pins": {
+    "1": "VBAT",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "3c1541b2-e177-4a46-ac5a-9d91ff71c53d",
+   "mpn": "LP402025JU+PCM+2 WIRES 50MM",
+   "mfr": "Jauch",
+   "cost": 2.4,
+   "desc": "LiPo 4.0x20x25 mm, 140 mAh, with PCM",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "U5",
+   "value": "TPS62840",
+   "footprint": "Package_SON:VSON-8_1.5x2mm_P0.5mm",
+   "pins": {
+    "2": "VSYS",
+    "4": "VSYS",
+    "6": "GND",
+    "3": "GND",
+    "5": "BUCK_VSET",
+    "7": "BUCK_SW",
+    "8": "+3V0",
+    "1": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "2a2ec791-b3eb-4bae-906c-d0bc10db8709",
+   "mpn": "TPS62840DLCR",
+   "mfr": "Texas Instruments",
+   "cost": 0.55,
+   "desc": "750 mA buck, 60 nA Iq, 3.0 V",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": true
+  },
+  {
+   "ref": "R4",
+   "value": "52.3k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "BUCK_VSET",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "9326dba1-70ff-4494-be67-e4532ac5c50e",
+   "mpn": "RC0402FR-0752K3L",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "L5",
+   "value": "2.2u",
+   "footprint": "Inductor_SMD:L_0805_2012Metric",
+   "pins": {
+    "1": "BUCK_SW",
+    "2": "+3V0"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "be175e43-30d7-4c09-a98f-f03d8af2471d",
+   "mpn": "DFE201210U-2R2M=P2",
+   "mfr": "Murata",
+   "cost": 0.1,
+   "desc": "2.2 uH 2012 power inductor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C4",
+   "value": "4.7u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "VSYS",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "d25199e1-94ba-4dd7-bbf2-195a86466556",
+   "mpn": "GRM155R60J475ME47D",
+   "mfr": "Murata",
+   "cost": 0.008,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C5",
+   "value": "10u",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "7d9c5dc6-91cb-4423-b7eb-7e64d19b179e",
+   "mpn": "GRM188R61A106KE69D",
+   "mfr": "Murata",
+   "cost": 0.012,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R5",
+   "value": "1M",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "VBAT",
+    "2": "VBAT_SENSE"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "3f1eeb80-49b3-401b-9c06-6610efef2698",
+   "mpn": "RC0402FR-071ML",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R6",
+   "value": "1M",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "VBAT_SENSE",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "f788101f-0d32-4212-960a-79288c252c87",
+   "mpn": "RC0402FR-071ML",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C6",
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "VBAT_SENSE",
+    "2": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "c8b0827b-867e-4277-89e6-0fcee2a9ce5f",
+   "mpn": "GRM155R71C104KA88D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP1",
+   "value": "VIN",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "VIN"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "66c71f17-842e-4cd0-9fa9-c4f036ac66a2",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP2",
+   "value": "VBAT",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "VBAT"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "c47be680-74db-403f-9e41-cf7b61276916",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP3",
+   "value": "VSYS",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "VSYS"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "ad6cd5d1-3322-4ffc-b1d7-01baf485af31",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP4",
+   "value": "+3V0",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "+3V0"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "187171aa-0020-49f5-a03f-43471700ca0c",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP5",
+   "value": "GND",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "78b5b0c3-4413-4266-8d49-c9593a4662ed",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP6",
+   "value": "USB_DP",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "USB_DP"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "e54061b9-8ae5-461e-b9d2-31f695e7847c",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP7",
+   "value": "USB_DN",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "USB_DN"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "f8511fef-8fcd-4850-addf-46734e742df0",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "#FLG1",
+   "value": "PWR_FLAG",
+   "footprint": "",
+   "pins": {
+    "1": "VIN"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "24468380-d08e-49bf-b73e-e8f61e5cca8b",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "ERC power flag",
+   "place": {
+    "virtual": true
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "#FLG2",
+   "value": "PWR_FLAG",
+   "footprint": "",
+   "pins": {
+    "1": "VBAT"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "1930f0e8-f933-40b2-829e-1004221f22a6",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "ERC power flag",
+   "place": {
+    "virtual": true
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "#FLG3",
+   "value": "PWR_FLAG",
+   "footprint": "",
+   "pins": {
+    "1": "+3V0"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "090e4767-b598-426f-ac72-728082eb83d1",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "ERC power flag",
+   "place": {
+    "virtual": true
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "#FLG4",
+   "value": "PWR_FLAG",
+   "footprint": "",
+   "pins": {
+    "1": "GND"
+   },
+   "sheet": "power",
+   "sheet_uuid": "be284e81-df59-4b8a-8ca9-ea8dcc9bd92f",
+   "uuid": "598204bd-c617-4d7e-a895-1ade3a433311",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "ERC power flag",
+   "place": {
+    "virtual": true
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "U1",
+   "value": "nRF52833-QDAA",
+   "footprint": "Package_DFN_QFN:QFN-40-1EP_5x5mm_P0.4mm_EP3.6x3.6mm",
+   "pins": {
+    "1": "DEC1",
+    "2": "CHG_INT_N",
+    "3": "BNO_BOOT_N",
+    "4": "VBAT_SENSE",
+    "5": "BNO_WAKE",
+    "6": "LED_N",
+    "7": "FL_SCK",
+    "8": "+3V0",
+    "9": "+3V0",
+    "10": "VIN",
+    "11": "DECUSB",
+    "12": "USB_DN",
+    "13": "USB_DP",
+    "14": "FL_MOSI",
+    "15": "FL_MISO",
+    "16": "RESET_N",
+    "17": "FL_CS_N",
+    "18": "+3V0",
+    "19": "SWDIO",
+    "20": "SWDCLK",
+    "21": "DEC5",
+    "22": "I2C_SCL",
+    "23": "I2C_SDA",
+    "24": "RF_ANT",
+    "25": "GND",
+    "26": "DEC6",
+    "27": "DEC3",
+    "28": "XC1",
+    "29": "XC2",
+    "30": "+3V0",
+    "31": "BNO_INT_N",
+    "32": "BNO_RST_N",
+    "33": "BNO_SCK",
+    "34": "BNO_MOSI",
+    "35": "BNO_MISO",
+    "36": "BNO_CS_N",
+    "37": "GND",
+    "38": "DEC4",
+    "39": "DCC",
+    "40": "+3V0",
+    "41": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "7e966a55-198e-427d-9d2b-963fcb195f3c",
+   "mpn": "nRF52833-QDAA-R",
+   "mfr": "Nordic Semiconductor",
+   "cost": 2.7,
+   "desc": "BLE/2.4 GHz SoC, 512 kB flash, 128 kB RAM, USB",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": true
+  },
+  {
+   "ref": "C7",
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "DEC1",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "d0b59614-42fa-4652-b8bf-b4fefda3e0ff",
+   "mpn": "GRM155R71C104KA88D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C8",
+   "value": "100p",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "DEC3",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "ca3b2642-8dc6-41c3-8dbd-960bf2b263f8",
+   "mpn": "GRM1555C1H101JA01D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C9",
+   "value": "1u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "DEC4",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "a3c0a1a0-7a4e-4a5f-ab7e-42e90a6d8436",
+   "mpn": "GRM155R61A105KE15D",
+   "mfr": "Murata",
+   "cost": 0.004,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C10",
+   "value": "820p",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "DEC5",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "557345f4-6225-4f97-9240-b80d5f1854bb",
+   "mpn": "GRM1555C1H821JA01D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C11",
+   "value": "47n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "DEC6",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "e7837b3f-0c07-4b93-b753-e615069fde1d",
+   "mpn": "GRM155R71C473KA01D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C12",
+   "value": "4.7u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "DECUSB",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "6fe3557c-c98d-45a5-ba5a-826973226032",
+   "mpn": "GRM155R60J475ME47D",
+   "mfr": "Murata",
+   "cost": 0.008,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C16",
+   "value": "4.7u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "6353b027-afbb-4bce-9ad7-795d539400dc",
+   "mpn": "GRM155R60J475ME47D",
+   "mfr": "Murata",
+   "cost": 0.008,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C17",
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "f4d06581-ae15-4742-94cb-23220f26a86b",
+   "mpn": "GRM155R71C104KA88D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C18",
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "5d8ff02b-8848-4fb7-ae14-af846d8b94c9",
+   "mpn": "GRM155R71C104KA88D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C19",
+   "value": "1u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "VIN",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "8e7ec81a-5af1-4a42-8484-702a915499e7",
+   "mpn": "GRM155R61A105KE15D",
+   "mfr": "Murata",
+   "cost": 0.004,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "L1",
+   "value": "10u",
+   "footprint": "Inductor_SMD:L_0603_1608Metric",
+   "pins": {
+    "1": "DCC",
+    "2": "DCC_L"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "348a7360-319e-4947-b889-9567e6fe1fb0",
+   "mpn": "LQM18PN100MFRL",
+   "mfr": "Murata",
+   "cost": 0.05,
+   "desc": "DC/DC 10 uH",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "L2",
+   "value": "15n",
+   "footprint": "Inductor_SMD:L_0402_1005Metric",
+   "pins": {
+    "1": "DCC_L",
+    "2": "DEC4"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "13e886ba-e868-4930-92b2-622c1dce4aef",
+   "mpn": "LQG15HS15NJ02D",
+   "mfr": "Murata",
+   "cost": 0.02,
+   "desc": "DC/DC 15 nH",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "Y1",
+   "value": "32MHz",
+   "footprint": "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm",
+   "pins": {
+    "1": "XC1",
+    "3": "XC2",
+    "2": "GND",
+    "4": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "2587376e-88c0-4ee7-b5b8-5f1168f043eb",
+   "mpn": "XRCGB32M000F2P00R0",
+   "mfr": "Murata",
+   "cost": 0.3,
+   "desc": "32 MHz 2016, CL 8 pF, +/-10 ppm (Nordic-qualified)",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C20",
+   "value": "12p",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "XC1",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "417aea34-ff8d-44a2-b537-6c56e89d59e1",
+   "mpn": "GRM1555C1H120JA01D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C21",
+   "value": "12p",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "XC2",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "c36d670f-7536-48a4-96c9-173e25f21d4a",
+   "mpn": "GRM1555C1H120JA01D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "L3",
+   "value": "3.9n",
+   "footprint": "Inductor_SMD:L_0402_1005Metric",
+   "pins": {
+    "1": "RF_ANT",
+    "2": "RF_50"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "e99ffabe-fe99-4e3d-be18-b5b96e535e1c",
+   "mpn": "LQP03TN3N9B02D",
+   "mfr": "Murata",
+   "cost": 0.03,
+   "desc": "Nordic ref match, TUNE",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C13",
+   "value": "0.8p",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "RF_50",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "99dc3428-ec6a-4b71-b406-a9f87ebcecac",
+   "mpn": "GJM1555C1HR80BB01D",
+   "mfr": "Murata",
+   "cost": 0.01,
+   "desc": "Nordic ref match, TUNE",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C14",
+   "value": "DNP",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "RF_50",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "74eb0f06-a07f-482a-b522-d77541e5028d",
+   "mpn": "GJM1555C1H1R0BB01D",
+   "mfr": "Murata",
+   "cost": 0.01,
+   "desc": "Antenna pi-match shunt 1, TUNE",
+   "place": null,
+   "dnp": true,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "L4",
+   "value": "1.8n",
+   "footprint": "Inductor_SMD:L_0402_1005Metric",
+   "pins": {
+    "1": "RF_50",
+    "2": "RF_FEED"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "74fb4d06-91a8-4d36-88d3-bef7f1ef9f0f",
+   "mpn": "LQP03TN1N8B02D",
+   "mfr": "Murata",
+   "cost": 0.03,
+   "desc": "Antenna pi-match series, TUNE",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C15",
+   "value": "DNP",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "RF_FEED",
+    "2": "GND"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "df3b2cae-0ee5-4fef-838b-faebcea2c113",
+   "mpn": "GJM1555C1H1R0BB01D",
+   "mfr": "Murata",
+   "cost": 0.01,
+   "desc": "Antenna pi-match shunt 2, TUNE",
+   "place": null,
+   "dnp": true,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "AE1",
+   "value": "2450AT18B100",
+   "footprint": "RF_Antenna:Johanson_2450AT18x100",
+   "pins": {
+    "1": "RF_FEED",
+    "2": null
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "a34259c3-cf3a-44eb-8cca-e9cff537cd9a",
+   "mpn": "2450AT18B100E",
+   "mfr": "Johanson Technology",
+   "cost": 0.22,
+   "desc": "2.45 GHz chip antenna 3.2x1.6 mm",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "D1",
+   "value": "GREEN",
+   "footprint": "LED_SMD:LED_0402_1005Metric",
+   "pins": {
+    "1": "LED_N",
+    "2": "LED_A"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "e64820ff-4fdf-49f2-8145-8e08a42beb3c",
+   "mpn": "LTST-C191KGKT",
+   "mfr": "Lite-On",
+   "cost": 0.03,
+   "desc": "Status LED (light pipe in lid)",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R7",
+   "value": "1k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "LED_A"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "10bc3698-4bba-4182-a418-2c43bdbfa4a1",
+   "mpn": "RC0402FR-071KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP10",
+   "value": "SWDIO",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "SWDIO"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "3b7a38f7-701e-4b2b-8ef3-5c756373b545",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP11",
+   "value": "SWDCLK",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "SWDCLK"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "54438be9-ddb8-4cf6-bdfa-61089e649a9e",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP12",
+   "value": "RESET_N",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "RESET_N"
+   },
+   "sheet": "mcu",
+   "sheet_uuid": "14434be4-6b4f-43bb-b09b-ffe004527ca6",
+   "uuid": "8c3c04e9-e01a-4c52-8010-77416f9831a9",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "U2",
+   "value": "BNO085",
+   "footprint": "Package_LGA:LGA-28_5.2x3.8mm_P0.5mm",
+   "pins": {
+    "3": "+3V0",
+    "28": "+3V0",
+    "9": "BNO_CAP",
+    "11": "BNO_RST_N",
+    "4": "BNO_BOOT_N",
+    "5": "+3V0",
+    "6": "BNO_WAKE",
+    "10": "GND",
+    "27": "BNO_XIN",
+    "26": "BNO_XOUT",
+    "2": "GND",
+    "25": "GND",
+    "18": "BNO_CS_N",
+    "19": "BNO_SCK",
+    "17": "BNO_MOSI",
+    "20": "BNO_MISO",
+    "14": "BNO_INT_N",
+    "15": "BNO_ENV_SCL",
+    "16": "BNO_ENV_SDA",
+    "1": null,
+    "7": null,
+    "8": null,
+    "12": null,
+    "13": null,
+    "21": null,
+    "22": null,
+    "23": null,
+    "24": null
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "e413c3fc-7964-4e32-9033-4303a4e67d79",
+   "mpn": "BNO085",
+   "mfr": "CEVA / Bosch Sensortec",
+   "cost": 9.8,
+   "desc": "9-axis IMU with SH-2 hub (accel+gyro used)",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": true
+  },
+  {
+   "ref": "C22",
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "GND"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "52ff3f66-091e-4803-bab7-56a6b6bd9611",
+   "mpn": "GRM155R71C104KA88D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C23",
+   "value": "1u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "GND"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "14e94745-48d4-4bf4-843c-6cbb982ffffe",
+   "mpn": "GRM155R61A105KE15D",
+   "mfr": "Murata",
+   "cost": 0.004,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C24",
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "BNO_CAP",
+    "2": "GND"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "cbefedba-b556-45d4-b628-45dcaf2145ff",
+   "mpn": "GRM155R71C104KA88D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "Y2",
+   "value": "32.768kHz",
+   "footprint": "Crystal:Crystal_SMD_MicroCrystal_CM9V-T1A-2Pin_1.6x1.0mm",
+   "pins": {
+    "1": "BNO_XIN",
+    "2": "BNO_XOUT"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "0793849d-85b8-4c53-86bd-628bd8a3626e",
+   "mpn": "CM9V-T1A 32.768kHz 12.5pF +/-20ppm TA QC",
+   "mfr": "Micro Crystal",
+   "cost": 0.45,
+   "desc": "BNO085 32.768 kHz crystal, CL 12.5 pF (DS 1.2.1)",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C25",
+   "value": "18p",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "BNO_XIN",
+    "2": "GND"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "808b1bed-6a55-4417-bce6-b529bdb0669f",
+   "mpn": "GRM1555C1H180JA01D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C26",
+   "value": "18p",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "BNO_XOUT",
+    "2": "GND"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "f823297c-279f-48a4-829a-f8eb53495a0e",
+   "mpn": "GRM1555C1H180JA01D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R8",
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "BNO_RST_N"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "d8582f59-c1bd-497c-826b-0f49e54e21d4",
+   "mpn": "RC0402FR-0710KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R9",
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "BNO_BOOT_N"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "51ba7216-59f4-4ed2-8a6b-3b0288b8b875",
+   "mpn": "RC0402FR-0710KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R10",
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "BNO_WAKE"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "cb78c4a5-8f0b-407a-a8c3-fd02e529c33a",
+   "mpn": "RC0402FR-0710KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R11",
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "BNO_CS_N"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "3217dd20-1bd9-476e-b9e7-c876dafa16f1",
+   "mpn": "RC0402FR-0710KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R12",
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "BNO_ENV_SCL"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "be6a084b-c67f-48e8-8df3-9386727d4e3d",
+   "mpn": "RC0402FR-0710KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R13",
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "BNO_ENV_SDA"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "ab6600a0-917d-4458-9daa-7cdd32da37ab",
+   "mpn": "RC0402FR-0710KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "U3",
+   "value": "W25Q512JV",
+   "footprint": "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm",
+   "pins": {
+    "8": "+3V0",
+    "3": "+3V0",
+    "7": "+3V0",
+    "4": "GND",
+    "9": "GND",
+    "1": "FL_CS_N",
+    "6": "FL_SCK",
+    "5": "FL_MOSI",
+    "2": "FL_MISO"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "7a2252ab-475b-44d7-b3d9-11b0d18c35ff",
+   "mpn": "W25Q512JVEIQ",
+   "mfr": "Winbond",
+   "cost": 3.3,
+   "desc": "512 Mbit SPI NOR, 100k cycles, 20-yr retention",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "C27",
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "GND"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "8fcf1b6c-7a18-4fce-bbc9-250bc606a684",
+   "mpn": "GRM155R71C104KA88D",
+   "mfr": "Murata",
+   "cost": 0.003,
+   "desc": "Capacitor",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "R14",
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "pins": {
+    "1": "+3V0",
+    "2": "FL_CS_N"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "45d82a16-a839-43ea-9c8b-bc7a47bbf7f7",
+   "mpn": "RC0402FR-0710KL",
+   "mfr": "Yageo",
+   "cost": 0.002,
+   "desc": "Resistor 0402 1%",
+   "place": null,
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP8",
+   "value": "BNO_INT_N",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "BNO_INT_N"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "17117929-4d98-4c3f-9a90-3728517a5e00",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  },
+  {
+   "ref": "TP9",
+   "value": "BNO_BOOT_N",
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "pins": {
+    "1": "BNO_BOOT_N"
+   },
+   "sheet": "sensor",
+   "sheet_uuid": "1d5eeb59-2d1d-4d34-bdfd-0a23cc733f1a",
+   "uuid": "a3356c3a-dc56-4a74-b7fb-ca1c1267a8fc",
+   "mpn": "",
+   "mfr": "",
+   "cost": 0.0,
+   "desc": "Bare-copper test pad (bed-of-nails)",
+   "place": {
+    "side": "B"
+   },
+   "dnp": false,
+   "note": "",
+   "single_source": false
+  }
+ ],
+ "nets": [
+  "+3V0",
+  "BNO_BOOT_N",
+  "BNO_CAP",
+  "BNO_CS_N",
+  "BNO_ENV_SCL",
+  "BNO_ENV_SDA",
+  "BNO_INT_N",
+  "BNO_MISO",
+  "BNO_MOSI",
+  "BNO_RST_N",
+  "BNO_SCK",
+  "BNO_WAKE",
+  "BNO_XIN",
+  "BNO_XOUT",
+  "BUCK_SW",
+  "BUCK_VSET",
+  "CHG_INT_N",
+  "CHG_TS",
+  "DCC",
+  "DCC_L",
+  "DEC1",
+  "DEC3",
+  "DEC4",
+  "DEC5",
+  "DEC6",
+  "DECUSB",
+  "FL_CS_N",
+  "FL_MISO",
+  "FL_MOSI",
+  "FL_SCK",
+  "GND",
+  "I2C_SCL",
+  "I2C_SDA",
+  "LED_A",
+  "LED_N",
+  "RESET_N",
+  "RF_50",
+  "RF_ANT",
+  "RF_FEED",
+  "SWDCLK",
+  "SWDIO",
+  "USB_DN",
+  "USB_DP",
+  "VBAT",
+  "VBAT_SENSE",
+  "VIN",
+  "VSYS",
+  "XC1",
+  "XC2"
+ ]
+}
