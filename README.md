@@ -1,8 +1,8 @@
 # Wireless IMU Strap
 
-![Node enclosure](mechanical/node_iso.png)
 
-A design study for a body-worn motion-capture system. By [Aumio Sarker](https://sarkeraumio.github.io).
+
+A design study for a body-worn motion-capture system.
 
 This repository holds the system design for 7 wireless BNO085 nodes, a USB receiver dongle, and a 7-slot USB-C charging and upload dock.
 
